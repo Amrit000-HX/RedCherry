@@ -1,0 +1,98 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #E3E2DE;
+  --foreground: #1B0E0D;
+  --card: #E3E2DE;
+  --card-foreground: #1B0E0D;
+  --popover: #E3E2DE;
+  --popover-foreground: #1B0E0D;
+  --primary: #C72A09;
+  --primary-foreground: #E3E2DE;
+  --secondary: #1B0E0D;
+  --secondary-foreground: #E3E2DE;
+  --muted: #61220F;
+  --muted-foreground: #E3E2DE;
+  --accent: #31EF07;
+  --accent-foreground: #1B0E0D;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: #1B0E0D;
+  --input: transparent;
+  --input-background: transparent;
+  --switch-background: #1B0E0D;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #31EF07;
+  --radius: 0rem;
+}
+
+.dark {
+  --background: #1B0E0D;
+  --foreground: #E3E2DE;
+  --card: #1B0E0D;
+  --card-foreground: #E3E2DE;
+  --popover: #1B0E0D;
+  --popover-foreground: #E3E2DE;
+  --primary: #C72A09;
+  --primary-foreground: #1B0E0D;
+  --secondary: #E3E2DE;
+  --secondary-foreground: #1B0E0D;
+  --muted: #61220F;
+  --muted-foreground: #1B0E0D;
+  --accent: #31EF07;
+  --accent-foreground: #1B0E0D;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: #E3E2DE;
+  --input: transparent;
+  --ring: #31EF07;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+  
+  /* Fonts */
+  --font-clash: 'Clash Grotesk', sans-serif;
+  --font-general: 'General Sans', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-general;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+}
